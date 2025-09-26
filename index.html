@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Message 2</title>
+  <link rel="icon" type="img/png" href="gift.png">
+  <style>
+    body {
+      background-color: #ffe6f0; /* Warna pink lembut */
+      font-family: 'Georgia', serif;
+      margin: 0;
+      padding: 0;
+      overflow-x: hidden;
+    }
+
+    .container {
+      max-width: 700px;
+      margin: 50px auto;
+      background-color: #fff0f5;
+      padding: 30px 40px;
+      border-radius: 15px;
+      box-shadow: 0 0 15px rgba(255, 182, 193, 0.6);
+      position: relative;
+      z-index: 2;
+    }
+
+    h1 {
+      text-align: center;
+      color: #d63384;
+      font-family: 'Courier New', Courier, monospace;
+    }
+
+    .date {
+      text-align: right;
+      color: #a0527d;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 18px;
+      line-height: 1.7;
+      color: #5a2945;
+    }
+
+    .signature {
+      margin-top: 40px;
+      text-align: right;
+      font-weight: bold;
+      color: #d63384;
+    }
+
+    .heart {
+      text-align: center;
+      font-size: 40px;
+      color: #ff69b4;
+      margin-top: 20px;
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 50px;
+      font-size: 14px;
+      color: #a0527d;
+    }
+
+    /* Efek animasi hati jatuh */
+    .floating-heart {
+      position: fixed;
+      top: -50px;
+      font-size: 24px;
+      animation: fall 5s linear infinite;
+      opacity: 0.8;
+      z-index: 1;
+    }
+
+    @keyframes fall {
+      0% {
+        transform: translateY(-50px) rotate(0deg);
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(100vh) rotate(360deg);
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1><33</h1>
+    <div class="date">27 September 2025</div>
+
+    <p>Hai Cantikaa,</p>
+
+    <p>
+      Bagaimana kabarnya?? Baik? sudah lama kita tidak chattan hehe. Jujur iner kangenn sekali sama cantika. Iner buat inii bukan supaya kita balikan atau gmnaa, iner sampaikan krna iner benar benar kangen saja sama cantika. Sepertinya cantika salah tanggap ya kenapa iner ajak putus dll. Coba liat posisi kita sekarang?? kita lebih fokus kan ke diri masing masing? tujuan iner ya inii. Sekarang iner saja iner sdh ikut banyak privat disinii, iner sudah punya banyak teman, iner sudah bisa bangun pagi sendirii, sdh banyak perubahann dari iner sekarang bahkan iner buat website ini karena keterusan belajar hehe. Tapi ada satu si yang tidak bisa iner ubah. Iner tidak bisa ubah perasaan iner ke cantika. Iner ajak putus bukan untuk lupakan cantika, bahkan tidak ada niatan satupun untuk lupa cantika. Iner sekarang masih dengan perasaan yang sama, harapan yang sama juga untuk kita berdua. Iner tidak ada orang lain kok disinii. Iner tidak ada niatan sama sekali untuk cari orang baru, iner masih mau jadi tempat pulangnya cantika. Sejauh apapun kita berdua sekarangg, jangan lupa tempat pulang cantika ya?? segini dulu dehh suratnyaa, takut cantika jenuh juga bacanya.
+    </p>
+
+    <p>
+      Terima kasih ya untuk semuanya? iner belum sempat terima kasih soalnya waktu itu hehe. Oh yaa, iner tidak pernah bosan untuk bilang,, I LOVE YOUUUUU !!
+    </p>
+
+    <p>
+      Sehat sehat terus ya cantikaa.
+    </p>
+
+    <div class="signature">
+      From,<br> <br>
+      <em>Iner</em>
+    </div>
+
+    <div class="heart">💖</div>
+  </div>
+
+  <div class="footer">
+    By || Reiner Stevano
+  </div>
+
+  <script>
+    // Hati jatuh random
+    setInterval(() => {
+      const heart = document.createElement("div");
+      heart.classList.add("floating-heart");
+      heart.textContent = "💖";
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.fontSize = Math.random() * 20 + 20 + "px";
+      heart.style.animationDuration = (Math.random() * 3 + 3) + "s";
+      document.body.appendChild(heart);
+      setTimeout(() => heart.remove(), 5000);
+    }, 500);
+  </script>
+</body>
+</html>
